@@ -57,6 +57,7 @@ function addTask() {
     tasks.push(task);
 
     saveTasks();
+    saveHistory("Lisätty", task.title);
     displayTasks();
 
     taskInput.value = "";
