@@ -1,4 +1,4 @@
-let history = [];
+let history = JSON.parse(localStorage.getItem("taskHistory")) || [];
 function saveHistory(action, task) {
   let event = {
     action: action,
