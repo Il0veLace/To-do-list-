@@ -26,38 +26,59 @@
             </p>
         </section>
 
+        <section class="task-section">
+    <h2>Omat tehtävät</h2>
 
-        <section class="navigation-section">
+    <div class="task-container">
 
-            <div class="navigation-container">
-
-                <a href="lista.html" class="navigation-card">
-                    <span class="icon">📋</span>
-                    <h3>Omat tehtävät</h3>
-                    <p>Katso ja hallitse tehtäviäsi.</p>
-                </a>
-
-
-                <a href="lista.html" class="navigation-card">
-                    <span class="icon">➕</span>
-                    <h3>Lisää tehtävä</h3>
-                    <p>Lisää uusi tehtävä listallesi.</p>
-                </a>
-
-
-                <a href="historia.html" class="navigation-card">
-                    <span class="icon">🕒</span>
-                    <h3>Tehtävähistoria</h3>
-                    <p>Tarkastele aikaisempia tehtäviäsi.</p>
-                </a>
-
+        <!-- Shopping task -->
+        <article class="task-card">
+            <div class="task-labels">
+                <span class="category shopping">🛒 Ostokset</span>
+                <span class="status ongoing">🔄 Kesken</span>
+                <span class="priority">⭐ Tärkeä</span>
             </div>
 
-        </section>
+            <h3>Osta maitoa</h3>
+            <p>Muista ostaa maitoa kaupasta.</p>
+        </article>
 
-    </main>
+        <!-- Appointment task -->
+        <article class="task-card">
+            <div class="task-labels">
+                <span class="category appointment">📅 Ajanvaraus</span>
+                <span class="status ongoing">🔄 Kesken</span>
+            </div>
 
-    <footer>
+            <h3>Hammaslääkäriaika</h3>
+            <p>Torstaina klo 10.00</p>
+        </article>
+
+        <!-- Event task -->
+        <article class="task-card">
+            <div class="task-labels">
+                <span class="category event">🎉 Tapahtuma</span>
+                <span class="status completed">✅ Valmis</span>
+            </div>
+
+            <h3>Syntymäpäiväjuhlat</h3>
+            <p>Osta lahja ja onnittelukortti.</p>
+        </article>
+
+        <!-- Note task -->
+        <article class="task-card">
+            <div class="task-labels">
+                <span class="category note">📝 Muistiinpano</span>
+                <span class="status cancelled">❌ Peruutettu</span>
+            </div>
+
+            <h3>Muista soittaa</h3>
+            <p>Soita ystävälle viikonloppuna.</p>
+        </article>
+
+    </div>
+</section>
+  <footer>
         <p>Oma tehtävälista – Arjen helpottamiseksi</p>
     </footer>
 
