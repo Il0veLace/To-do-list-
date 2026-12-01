@@ -17,30 +17,31 @@
 
       <!-- Ilmoitukset käyttäjälle: Alexander muista kirjoittaa tekstiä tähän -->
       <p id="ilmoitus" role="status"></p>
+
+      <table>
+        <thread>
+          <tr>
+            <th scope="col">Päivämäärä</th>
+            <th scope="col">Toiminto</th>
+          </tr>
+        </thread>
+        <tbody id="historia-lista"></tbody>
+      </table>
+
+      <!-- Minä lisään esimerkkirivin jonka poistan kun Alexander on saanut historia.js kautta lisättyä oikeat rivit -->
+      <tr>
+        <td><time datetime="26-02-2026">1.2.2026</time></td>
+        <td>Lisätty tehtävä: Varaa lääkäriaika</td>
+      </tr>
+      <tr>
+        <td><time datetime="2026-11-11">11.11.2026</time></td>
+        <td>Valmis tehtävä: Käy kaupassa</td>
+      </tr>
+      <tr>
+        <td><time datetime="2025-11--02">2.11.2025</time></td>
+        <td>Poistettu tehtävä:Soita Sannalle</td>
+      </tr>
     </main>
-
-    <table>
-      <thread>
-        <tr>
-          <th scope="col">Päivämäärä</th>
-          <th scope="col">Toiminto</th>
-        </tr>
-      </thread>
-      <tbody id="historia-lista"></tbody>
-    </table>
-
-    <!-- Minä lisään esimerkkirivin jonka poistan kun Alexander on saanut historia.js kautta lisättyä oikeat rivit -->
-    <tr>
-      <td><time datetime="26-02-2026">1.2.2026</time></td>
-      <td>Lisätty tehtävä: Varaa lääkäriaika</td>
-    </tr>
-    <tr>
-      <td><time datetime="2026-11-11">11.11.2026</time></td>
-      <td>Valmis tehtävä: Käy kaupassa</td>
-    </tr>
-    <tr>
-      <td><time datetime="2025-11--02">2.11.2025</time></td>
-      <td>Poistettu tehtävä:Soita Sannalle</td>
-    </tr>
+    <script src="historia.js"></script>
   </body>
 </html>
