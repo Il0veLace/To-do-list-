@@ -1,29 +1,49 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fi">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Historia-To-do List</title>
-</head>
-<body>
-    
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Muutoshistoria</title>
+    <link rel="stylesheet" href="lista.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Muutoshistoria</h1>
+      <a href="lista.html" class="nappi">&larr; Takaisin tehtävälistaan</a>
+    </header>
+
+    <main>
+      <p>Tältä sivulta näet, mitä tehtävälistaan on tehty ja milloin.</p>
+
+      <!-- Ilmoitukset käyttäjälle: Alexander muista kirjoittaa tekstiä tähän -->
+      <p id="ilmoitus" role="status"></p>
+
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">Päivämäärä</th>
+            <th scope="col">Toiminto</th>
+          </tr>
+        </thead>
+        <tbody id="historia-lista">
+          <!-- Minä lisään esimerkkirivin jonka poistan kun Alexander on saanut historia.js kautta lisättyä oikeat rivit -->
+          <tr>
+            <td><time datetime="2026-02-01">1.2.2026</time></td>
+            <td>Lisätty tehtävä: Varaa lääkäriaika</td>
+          </tr>
+          <tr>
+            <td><time datetime="2025-11-11">11.11.2025</time></td>
+            <td>Valmis tehtävä: Käy kaupassa</td>
+          </tr>
+          <tr>
+            <td><time datetime="2025-11-02">2.11.2025</time></td>
+            <td>Poistettu tehtävä: Soita Sannalle</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <p id="tyhja-viesti" hidden>Historiassa ei ole vielä muutoksia.</p>
+    </main>
     <script src="historia.js"></script>
-</body>
- <section class="navigation-section">
-
-            <div class="navigation-container">
-
-                <a href="historia.html" class="navigation-card">
-                    <span class="icon">🕒</span>
-                    <h3>Tehtävähistoria</h3>
-                    <p>Tarkastele aikaisempia tehtäviäsi.</p>
-                </a>
-
-            </div>
-<a href="lista.html" class="navigation-card">
-    <span class="icon">📋</span>
-    <h3>Omat tehtävät</h3>
-    <p>Tarkastele ja hallitse omia tehtäviäsi.</p>
-</a>
-        </section>
+  </body>
 </html>
