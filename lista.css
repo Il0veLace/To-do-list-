@@ -221,3 +221,22 @@ footer {
         grid-template-columns: 1fr;
     }
 }
+
+.task-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    overflow-wrap: anywhere;
+}
+
+.delete-button {
+    background-color: #a83232;
+    color: white;
+    padding: 10px 15px;
+    flex-shrink: 0;
+}
+
+.delete-button:hover {
+    background-color: #802525;
+}
