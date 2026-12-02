@@ -1,11 +1,15 @@
+
 <!DOCTYPE html>
 <html lang="fi">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Elderly To-do-list</title>
+
+    <title>Oma tehtävälista</title>
+
     <link rel="stylesheet" href="style.css">
+    <script src="lista.js" defer></script>
 </head>
 
 <body>
@@ -21,7 +25,7 @@
 
             <p>
                 Täällä voit hallita tehtäviäsi,
-                lisätä uusia tehtäviä ja tarkastella    
+                lisätä uusia tehtäviä ja tarkastella
                 aikaisempia tehtäviäsi.
             </p>
         </section>
@@ -32,26 +36,28 @@
 
             <input
                 type="text"
-               id="task-input"
-               placeholder="Kirjoita uusi tehtävä"
+                id="task-input"
+                placeholder="Kirjoita uusi tehtävä"
             >
 
-         <button id="add-task">
-             Lisää tehtävä
-         </button>
+            <button id="add-task">
+                Lisää tehtävä
+            </button>
 
-            <div id="task-list">
-
-        </section>
-
-            <div class="task-container" id="task-container">
+            <div class="task-container" id="task-list">
                 <!-- JavaScript adds tasks here -->
             </div>
+
         </section>
 
         <section class="history-section">
+
             <h2>Aikaisemmat tehtävät</h2>
-            <a href="historia.html">Katso tehtävähistoria</a>
+
+            <a href="historia.html">
+                Katso tehtävähistoria
+            </a>
+
         </section>
 
     </main>
@@ -59,7 +65,7 @@
     <footer>
         <p>Oma tehtävälista – Arjen helpottamiseksi</p>
     </footer>
-    <script src="lista.js" defer></script>
+
 </body>
 
 </html>
