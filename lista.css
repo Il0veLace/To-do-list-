@@ -200,3 +200,24 @@ footer {
         margin: 25px auto;
     }
 }
+
+/* TASK LIST */
+
+#task-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin-top: 20px;
+}
+
+/* MOBILE LAYOUT */
+
+@media (max-width: 650px) {
+    #task-input {
+        width: 100%;
+    }
+
+    #task-list {
+        grid-template-columns: 1fr;
+    }
+}
