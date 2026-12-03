@@ -240,3 +240,157 @@ footer {
 .delete-button:hover {
     background-color: #802525;
 }
+/* HISTORY PAGE */
+
+.history-section {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 30px;
+}
+
+.history-section h2 {
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+/* BACK BUTTON */
+
+.nappi {
+    display: inline-block;
+    background-color: #285d8a;
+    color: white;
+    text-decoration: none;
+    padding: 12px 22px;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.nappi:hover {
+    background-color: #193f60;
+}
+
+/* HISTORY BOX */
+
+.history-card {
+    background-color: white;
+    border: 1px solid #dce3eb;
+    border-radius: 12px;
+    padding: 25px;
+    margin: 25px 0;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.06);
+    overflow-x: auto;
+}
+
+/* HISTORY TABLE */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+th {
+    background-color: #dceaf7;
+    color: #193653;
+    padding: 16px;
+    font-size: 18px;
+}
+
+td {
+    padding: 16px;
+    border-bottom: 1px solid #dce3eb;
+    font-size: 17px;
+}
+
+tr:last-child td {
+    border-bottom: none;
+}
+
+/* EMPTY MESSAGE */
+
+#tyhja-viesti {
+    padding: 20px;
+    text-align: center;
+    color: #526477;
+    font-size: 18px;
+}
+
+/* CLEAR HISTORY BUTTON */
+
+.delete-button {
+    background-color: #a83e3e;
+    color: white;
+    border: none;
+    padding: 13px 22px;
+    border-radius: 8px;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+.delete-button:hover {
+    background-color: #812c2c;
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+    .history-section {
+        padding: 15px;
+    }
+
+    .history-card {
+        padding: 12px;
+    }
+
+    th, td {
+        padding: 10px;
+        font-size: 15px;
+    }
+}
+/* IMPROVED TEXT SPACING */
+
+body {
+    line-height: 1.8;
+}
+
+.history-section p {
+    margin-bottom: 20px;
+}
+
+.history-section h2 {
+    margin-bottom: 18px;
+}
+
+/* HISTORY TABLE SPACING */
+
+th,
+td {
+    padding: 20px;
+    line-height: 1.8;
+}
+
+/* SPACE BETWEEN HISTORY ENTRIES */
+
+tbody tr td {
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+/* HISTORY NAVIGATION BUTTON */
+
+.nappi {
+    display: inline-block;
+    background-color: #285d8a;
+    color: white;
+    text-decoration: none;
+    padding: 12px 22px;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.nappi:hover {
+    background-color: #193f60;
+}

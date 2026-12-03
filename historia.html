@@ -1,42 +1,67 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="fi">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Muutoshistoria</title>
-    <link rel="stylesheet" href="lista.css" />
-  </head>
-  <body>
+
+    <link rel="stylesheet" href="lista.css">
+</head>
+
+<body>
+
     <header>
-      <h1>Muutoshistoria</h1>
-      <a href="lista.html" class="nappi">&larr; Takaisin tehtävälistaan</a>
+        <h1>Muutoshistoria</h1>
+
+        <a href="lista.html" class="nappi">
+            &larr; Takaisin tehtävälistaan
+        </a>
     </header>
 
     <main>
-      <p>Tältä sivulta näet, mitä tehtävälistaan on tehty ja milloin.</p>
 
-      <!-- Ilmoitukset käyttäjälle: Alexander muista kirjoittaa tekstiä tähän -->
-      <p id="ilmoitus" role="status"></p>
+        <section class="history-section">
 
-      <table>
-        <thead>
-          <tr>
-            <th scope="col">Päivämäärä</th>
-            <th scope="col">Toiminto</th>
-          </tr>
-        </thead>
-        <tbody id="historia-lista">
-        </tbody>
+            <h2>Tehtävien historia</h2>
 
-      </table>
+            <p>
+                Tältä sivulta näet, mitä tehtävälistaan
+                on tehty ja milloin.
+            </p>
 
-      <p id="tyhja-viesti" hidden>Historiassa ei ole vielä muutoksia.</p>
+            <p id="ilmoitus" role="status"></p>
 
-     <button id="clear-history" class="delete-button">
-    Tyhjennä historia
-</button>
-      
+            <div class="history-card">
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th scope="col">Päivämäärä</th>
+                            <th scope="col">Toiminto</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="historia-lista">
+                    </tbody>
+                </table>
+
+                <p id="tyhja-viesti" hidden>
+                    Historiassa ei ole vielä muutoksia.
+                </p>
+
+            </div>
+
+            <button id="clear-history" class="delete-button">
+                Tyhjennä historia
+            </button>
+
+        </section>
+
     </main>
+
     <script src="historia.js"></script>
-  </body>
+
+</body>
 </html>
